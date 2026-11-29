@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Babita Nayek &amp; Milan Maji — Royal Wedding Invitation</title>
+  <meta name="description" content="Together with their families, Babita Nayek &amp; Milan Maji invite you to celebrate their royal wedding on 22 February 2027." />
+
+  <!-- Luxury Editorial, Devanagari & Bengali Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Noto+Serif+Bengali:wght@500;700&family=Noto+Serif+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/royal.css" />
+</head>
+<body class="modal-locked">
+
+  <!-- =======================================================================
+       AMBIENT ANIMATED MANDALA BACKGROUNDS & PARTICLE CANVASES
+       ======================================================================= -->
+  <div class="ambient-mandala-layer" aria-hidden="true">
+    <svg class="mandala-orb mandala-orb--top" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.6">
+      <circle cx="100" cy="100" r="94" stroke-dasharray="3 3" />
+      <circle cx="100" cy="100" r="78" />
+      <circle cx="100" cy="100" r="56" stroke-dasharray="2 2" />
+      <circle cx="100" cy="100" r="34" />
+      <g>
+        <path d="M100 6 C112 36,112 66,100 96 C88 66,88 36,100 6Z" />
+        <path d="M100 104 C112 134,112 164,100 194 C88 164,88 134,100 104Z" />
+        <path d="M6 100 C36 88,66 88,96 100 C66 112,36 112,6 100Z" />
+        <path d="M104 100 C134 88,164 88,194 100 C164 112,134 112,104 100Z" />
+      </g>
+      <g transform="rotate(45 100 100)">
+        <path d="M100 6 C112 36,112 66,100 96 C88 66,88 36,100 6Z" />
+        <path d="M100 104 C112 134,112 164,100 194 C88 164,88 134,100 104Z" />
+        <path d="M6 100 C36 88,66 88,96 100 C66 112,36 112,6 100Z" />
+        <path d="M104 100 C134 88,164 88,194 100 C164 112,134 112,104 100Z" />
+      </g>
+      <g transform="rotate(22.5 100 100)" opacity="0.65">
+        <polygon points="100,16 184,100 100,184 16,100" />
+        <polygon points="40,40 160,40 160,160 40,160" />
+      </g>
+    </svg>
+
+    <svg class="mandala-orb mandala-orb--bottom" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.6">
+      <circle cx="100" cy="100" r="94" />
+      <circle cx="100" cy="100" r="72" stroke-dasharray="4 3" />
+      <circle cx="100" cy="100" r="46" />
+      <polygon points="100,8 192,100 100,192 8,100" />
+      <polygon points="34,34 166,34 166,166 34,166" />
+      <polygon points="100,20 140,100 100,180 60,100" />
+      <polygon points="20,100 100,60 180,100 100,140" />
+    </svg>
+  </div>
+
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- =======================================================================
+       3D ROYAL INVITATION OPENING EXPERIENCE (WAX SEAL + BOTANICAL LANTERN DOORS)
+       ======================================================================= -->
+  <div id="invite-curtain" class="invite-curtain" role="dialog" aria-modal="true" aria-label="Royal Wedding 3D Invitation">
+    <div class="invite-stage">
+      <div class="invite-backdrop-glow"></div>
+
+      <div class="invite-inner-card">
+        <img src="assets/real-save-the-date-card.jpg" alt="Babita and Milan Official Save the Date Card" style="width: 170px; border-radius: 14px; border: 1.5px solid var(--gold-400); box-shadow: 0 12px 30px rgba(0,0,0,0.65); margin-bottom: 14px;" />
+        <p class="sanskrit-shloka" style="font-size: 1.05rem; margin-bottom: 6px;">ॐ श्री गणेशाय नमः • शुभ विवाह</p>
+        <h2 class="gold-foil-text" style="font-family: var(--font-display); font-size: 1.95rem;">Babita &amp; Milan</h2>
+        <p style="font-family: var(--font-editorial); font-style: italic; color: var(--text-secondary); margin-top: 6px;">
+          Mon, 22 Feb 2027 at 07:00 PM • Khasbazar, Debra
+        </p>
+      </div>
+
+      <div class="invite-door invite-door--left">
+        <svg class="door-lantern" viewBox="0 0 60 110" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="30" y1="0" x2="30" y2="28" />
+          <path d="M22 28 H38 L44 42 V72 L30 88 L16 72 V42 Z" fill="rgba(246,200,90,0.16)" />
+          <circle cx="30" cy="56" r="5" fill="#ffeaa7" stroke="none" />
+          <line x1="30" y1="88" x2="30" y2="102" />
+        </svg>
+        <svg class="door-mandala-half" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="100" cy="100" r="90" />
+          <circle cx="100" cy="100" r="65" stroke-dasharray="3 3" />
+          <circle cx="100" cy="100" r="40" />
+          <polygon points="100,10 190,100 100,190 10,100" />
+        </svg>
+        <svg class="door-floral-corner" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M10 110 C25 75, 55 45, 105 25" />
+          <circle cx="36" cy="82" r="12" fill="rgba(212,175,55,0.15)" />
+          <circle cx="64" cy="54" r="9" fill="rgba(212,175,55,0.12)" />
+          <circle cx="90" cy="36" r="7" />
+        </svg>
+      </div>
+
+      <div class="invite-door invite-door--right">
+        <svg class="door-lantern" viewBox="0 0 60 110" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="30" y1="0" x2="30" y2="28" />
+          <path d="M22 28 H38 L44 42 V72 L30 88 L16 72 V42 Z" fill="rgba(246,200,90,0.16)" />
+          <circle cx="30" cy="56" r="5" fill="#ffeaa7" stroke="none" />
+          <line x1="30" y1="88" x2="30" y2="102" />
+        </svg>
+        <svg class="door-mandala-half" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="100" cy="100" r="90" />
+          <circle cx="100" cy="100" r="65" stroke-dasharray="3 3" />
+          <circle cx="100" cy="100" r="40" />
+          <polygon points="100,10 190,100 100,190 10,100" />
+        </svg>
+        <svg class="door-floral-corner" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M10 110 C25 75, 55 45, 105 25" />
+          <circle cx="36" cy="82" r="12" fill="rgba(212,175,55,0.15)" />
+          <circle cx="64" cy="54" r="9" fill="rgba(212,175,55,0.12)" />
+          <circle cx="90" cy="36" r="7" />
+        </svg>
+      </div>
+
+      <div class="invite-front-caption">
+        <div class="sanskrit-shloka" style="font-size: 1.05rem;">॥ श्री गणेशाय नमः ॥</div>
+        <div style="font-family: var(--font-title); font-size: 0.78rem; letter-spacing: 0.25em; color: var(--gold-200); margin-top: 6px;">
+          ROYAL DARBAR INVITATION
+        </div>
+      </div>
+
+      <button id="open-invite-btn" class="wax-seal-btn" type="button" aria-label="Open Royal Invitation">
+        <div class="wax-seal-medallion">
+          <span class="wax-seal-ring"></span>
+          <span class="wax-seal-monogram">B&amp;M</span>
+        </div>
+        <span class="seal-cta-pill">✨ Break Royal Seal &amp; Enter</span>
+      </button>
+
+      <div class="invite-bottom-note">Tap the gold crest to unveil fireworks, music &amp; celebrations</div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       TOP ROYAL SCROLLING BANNER + PROGRESS RIBBON (PHONE & DESKTOP)
+       ======================================================================= -->
+  <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <div id="royal-marquee-banner" class="royal-marquee-banner" aria-label="Wedding Celebration Ticker">
+    <div class="royal-marquee-track">
+      <span>✨ শুভ বিবাহ • BABITA NAYEK 💍 MILAN MAJI • 22 FEBRUARY 2027 • DEBRA, PASCHIM MEDINIPUR • ASHIRBAAD • AIBURO-BHAAT • GAYE HOLUD • BOR JATRI • SUBHO DRISHTI • SAPTAPADI • BODHU BARAN • BOU-BHAT ✨</span>
+      <span aria-hidden="true">✨ শুভ বিবাহ • BABITA NAYEK 💍 MILAN MAJI • 22 FEBRUARY 2027 • DEBRA, PASCHIM MEDINIPUR • ASHIRBAAD • AIBURO-BHAAT • GAYE HOLUD • BOR JATRI • SUBHO DRISHTI • SAPTAPADI • BODHU BARAN • BOU-BHAT ✨</span>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       FLOATING ROYAL MUSIC PLAYER ("MANGAL RANG" LOOPED)
+       ======================================================================= -->
+  <aside id="music-dock" class="music-dock" aria-label="Mangal Rang Music Player">
+    <button id="music-play-btn" class="music-play-btn" type="button" aria-label="Play or pause Mangal Rang">
+      <span id="music-play-icon">▶</span>
+    </button>
+    <div class="music-meta">
+      <span id="music-track-title" class="music-title">Mangal Rang • Ramayana</span>
+      <span id="music-track-sub" class="music-sub">A.R. Rahman, Arijit Singh &amp; Shreya Ghoshal • Loop</span>
+    </div>
+    <div class="eq-bars" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <span class="music-track-btn" style="cursor: default;" title="Continuous Loop Enabled">🔁 Loop</span>
+  </aside>
+
+  <!-- =======================================================================
+       SECTION 1: PALACE-INSPIRED HERO SECTION + MONOGRAM + LIVE COUNTDOWN
+       ======================================================================= -->
+  <header id="hero" class="hero-palace">
+    <div class="hero-bg-media">
+      <img src="assets/palace-hero.jpg" alt="Illuminated Royal Indian Palace at twilight" class="hero-bg-img" fetchpriority="high" />
+      <div class="hero-bg-vignette"></div>
+    </div>
+
+    <div class="hero-jharokha-card">
+      <p class="sanskrit-shloka" style="font-size: clamp(0.95rem, 2.2vw, 1.2rem); margin-bottom: 14px;">
+        ॥ वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ । निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+      </p>
+
+      <!-- Couple Monogram SVG Animation (B & M) -->
+      <div class="hero-monogram-wrap">
+        <svg class="monogram-halo" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="0.9">
+          <circle cx="60" cy="60" r="56" stroke-dasharray="3 3" />
+          <circle cx="60" cy="60" r="46" />
+          <polygon points="60,4 116,60 60,116 4,60" opacity="0.55" />
+        </svg>
+        <svg class="monogram-svg-crest" viewBox="0 0 100 100" fill="none">
+          <path class="monogram-stroke" d="M22 76 V26 H38 C46 26 49 32 49 38 C49 44 45 48 39 50 C47 52 51 57 51 64 C51 71 46 76 38 76 H22 Z M22 50 H38" stroke="#f6e09e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="monogram-stroke" d="M54 76 V26 L68 52 L82 26 V76" stroke="#d4af37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="monogram-stroke" d="M50 11 C54 17, 54 21, 50 25 C46 21, 46 17, 50 11Z" stroke="#fff2be" stroke-width="1.8" fill="rgba(40,75,56,0.55)" />
+        </svg>
+      </div>
+
+      <div style="font-family: var(--font-title); font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold-300);">
+        Together With Their Families • Nayek &amp; Maji Houses
+      </div>
+
+      <h1 class="hero-couple-names gold-foil-text">
+        Babita Nayek <span class="hero-ampersand">&amp;</span> Milan Maji
+      </h1>
+
+      <p style="font-family: var(--font-editorial); font-style: italic; font-size: clamp(1.1rem, 2.2vw, 1.38rem); color: var(--text-secondary); margin-bottom: 18px;">
+        "You are invited to celebrate our wedding — share in the joy of our celebration."
+      </p>
+
+      <div class="hero-date-banner" style="background: linear-gradient(135deg, rgba(40, 75, 56, 0.45), rgba(107, 15, 31, 0.35));">
+        <span>📅 Wedding Date: 22 / 02 / 2027</span>
+        <span>•</span>
+        <span>🏰 Debra, Paschim Medinipur, West Bengal</span>
+      </div>
+
+      <div id="countdown-caption" style="font-family: var(--font-title); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-300); margin-bottom: 10px;">
+        Countdown to Subho Bibaho • 22 Feb 2027
+      </div>
+
+      <!-- Live Countdown -->
+      <div class="countdown-grid" role="timer" aria-label="Countdown to Subho Bibaho">
+        <div class="countdown-box">
+          <span id="cd-days" class="countdown-val">--</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-box">
+          <span id="cd-hours" class="countdown-val">--</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-box">
+          <span id="cd-mins" class="countdown-val">--</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-box">
+          <span id="cd-secs" class="countdown-val">--</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <div class="hero-cta-group">
+        <a href="#rsvp" class="btn-royal">💌 Confirm Your Royal Presence</a>
+        <a href="#schedule" class="btn-royal-outline">🪔 Explore Full Ceremony Schedule</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       SECTION 2: ROYAL COUPLE PORTRAIT & INTERACTIVE WEDDING JOURNEY TIMELINE
+       ======================================================================= -->
+  <section id="story" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">🪷 शुभ परिणय • Royal Chronicles</div>
+        <h2 class="section-title gold-foil-text">Two Souls, One Eternal Lineage</h2>
+        <p class="section-subtitle">
+          "यत्र नार्यस्तु पूज्यन्ते रमन्ते तत्र देवताः" — Celebrating sacred Bengali traditions across Debra, Paschim Medinipur.
+        </p>
+        <div class="royal-divider"><span>🪔</span></div>
+      </div>
+
+      <div class="couple-spotlight gsap-reveal">
+        <div class="arch-portrait-frame">
+          <img src="assets/real-royal-bridal.jpg" alt="Babita Nayek and Milan Maji in royal crimson and ivory wedding attire" loading="lazy" />
+          <div class="portrait-caption-tag">
+            Babita Nayek &amp; Milan Maji • Royal Bridal Portrait
+          </div>
+        </div>
+
+        <div class="royal-glass couple-blessing-card filigree-corners">
+          <p class="sanskrit-shloka" style="font-size: 1.05rem; margin-bottom: 10px;">सप्तपदी • सात वचन</p>
+          <h3 style="font-family: var(--font-display); font-size: 1.9rem; margin-bottom: 14px;" class="gold-foil-text">
+            A Promise Across Seven Lifetimes
+          </h3>
+          <p style="color: var(--text-secondary); margin-bottom: 16px; font-family: var(--font-editorial); font-size: 1.24rem; line-height: 1.65;">
+            Inspired by sacred Indian traditions — the golden Kalash, fresh mango leaves, jasmine garlands, and eternal promises — Babita and Milan invite every cherished relative and friend to share in the joy of their wedding celebration.
+          </p>
+          <p style="color: var(--text-muted); font-size: 0.94rem;">
+            Tap any chapter on our journey timeline below (we can customize each chapter with your personal milestones as you share more details!).
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Wedding Journey Timeline -->
+      <div class="timeline-wrapper">
+        <div class="timeline-spine" aria-hidden="true"></div>
+
+        <div class="timeline-item gsap-reveal">
+          <span class="timeline-dot"></span>
+          <div class="royal-glass timeline-card">
+            <div class="timeline-date">Chapter I • First Spark</div>
+            <h4 class="timeline-title">Where Two Worlds Met</h4>
+            <p style="color: var(--text-secondary);">A serendipitous meeting that turned an ordinary day into the beginning of forever for Babita and Milan.</p>
+            <div class="timeline-extra">
+              Ready to personalize with your exact meeting city, memory, and date whenever you share them!
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item gsap-reveal">
+          <span class="timeline-dot"></span>
+          <div class="royal-glass timeline-card">
+            <div class="timeline-date">Chapter II • Growing Closer</div>
+            <h4 class="timeline-title">Shared Dreams &amp; Laughter</h4>
+            <p style="color: var(--text-secondary);">Countless conversations, festive evenings, and quiet moments built a bond rooted in warmth and respect.</p>
+            <div class="timeline-extra">
+              Share your favorite trip or milestone together and we will weave it right into this chapter.
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item gsap-reveal">
+          <span class="timeline-dot"></span>
+          <div class="royal-glass timeline-card">
+            <div class="timeline-date">Chapter III • Family Blessings</div>
+            <h4 class="timeline-title">The Nayek &amp; Maji Families Unite</h4>
+            <p style="color: var(--text-secondary);">Surrounded by elders, sweet offerings, and sacred Kalash blessings, both families sealed the auspicious match.</p>
+            <div class="timeline-extra">
+              Ashirbaad &amp; Tilak rituals celebrated with joyful music and heartfelt prayers for a lifetime of harmony.
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item gsap-reveal">
+          <span class="timeline-dot"></span>
+          <div class="royal-glass timeline-card">
+            <div class="timeline-date">Chapter IV • 22 February 2027 • Subho Bibaho</div>
+            <h4 class="timeline-title">Saat Paak, Subho Drishti &amp; Saptapadi</h4>
+            <p style="color: var(--text-secondary);">With sacred conch shells, ululudhwani, Vedic chants, and your cherished presence, Babita Nayek &amp; Milan Maji unite forever.</p>
+            <div class="timeline-extra">
+              From Ashirbaad, Aiburo-bhaat &amp; Gaye Holud to Bor Boron, Sindoor Daan, and the grand Bou-bhat feast.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 2B: SAVE-THE-DATE CALENDAR, BENGALI EASELS & ROYAL CRIMSON SCROLL
+       ======================================================================= -->
+  <section id="templates-showcase" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">📌 Curated Royal Templates • শুভ পরিণয়</div>
+        <h2 class="section-title gold-foil-text">Save The Date, Easels &amp; Royal Scroll</h2>
+        <p class="section-subtitle">
+          Crafted directly from your Pinterest template inspirations — February 2027 memory calendar, infinity emblem, Bengali welcome standees, and interactive Crimson Resham Farman scroll.
+        </p>
+        <div class="royal-divider"><span>💍</span></div>
+      </div>
+
+      <div class="templates-grid">
+        <!-- Pin 1: Save-The-Date Polaroid Montage + Feb 2027 Calendar + Infinity Emblem -->
+        <div class="royal-glass savedate-card gsap-reveal">
+          <div class="polaroid-stack" aria-label="Babita and Milan real couple photo montage">
+            <div class="polaroid-frame">
+              <img src="assets/real-royal-bridal.jpg" alt="Babita and Milan Traditional Bridal Portrait" loading="lazy" />
+              <div class="polaroid-label">Royal Crimson &amp; Gold</div>
+            </div>
+            <div class="polaroid-frame">
+              <img src="assets/real-reception-sofa.jpg" alt="Babita and Milan Chandelier Reception Portrait" loading="lazy" />
+              <div class="polaroid-label">Chandelier Elegance</div>
+            </div>
+            <div class="polaroid-frame">
+              <img src="assets/real-garden-couple.jpg" alt="Babita and Milan Garden Engagement Portrait" loading="lazy" />
+              <div class="polaroid-label">Garden Romance</div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div class="calendar-widget">
+              <div class="calendar-month-title">FEBRUARY 2027</div>
+              <div class="calendar-weekdays">
+                <span>SUN</span><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span>
+              </div>
+              <div class="calendar-days">
+                <span></span>
+                <span class="cal-day">1</span><span class="cal-day">2</span><span class="cal-day">3</span><span class="cal-day">4</span><span class="cal-day">5</span><span class="cal-day">6</span>
+                <span class="cal-day">7</span><span class="cal-day">8</span><span class="cal-day">9</span><span class="cal-day">10</span><span class="cal-day">11</span><span class="cal-day">12</span><span class="cal-day">13</span>
+                <span class="cal-day">14</span><span class="cal-day">15</span><span class="cal-day">16</span><span class="cal-day">17</span><span class="cal-day">18</span><span class="cal-day">19</span><span class="cal-day">20</span>
+                <span class="cal-day">21</span><span class="cal-day cal-day--wedding" title="22 February 2027 — Babita &amp; Milan Wedding">❤️ 22</span><span class="cal-day">23</span><span class="cal-day">24</span><span class="cal-day">25</span><span class="cal-day">26</span><span class="cal-day">27</span>
+                <span class="cal-day">28</span>
+              </div>
+            </div>
+
+            <div class="infinity-crest-box">
+              <div style="font-family: var(--font-display); font-size: 1.05rem; color: var(--gold-200); margin-bottom: 8px;">
+                Subho Bibaho • Forever Together
+              </div>
+              <svg class="infinity-svg" viewBox="0 0 320 115" fill="none" aria-label="Babita and Milan Infinity Emblem">
+                <path d="M88 22 C42 22, 18 52, 18 65 C18 85, 42 102, 74 102 C118 102, 146 65, 160 56 C174 47, 202 22, 246 22 C278 22, 302 39, 302 62 C302 85, 278 102, 246 102 C202 102, 174 75, 160 65 C146 55, 118 22, 88 22 Z" stroke="#f6e09e" stroke-width="3" />
+                <text x="82" y="69" text-anchor="middle" fill="#f6e09e" font-family="Cormorant Garamond, serif" font-style="italic" font-size="22" font-weight="600">Babita</text>
+                <text x="238" y="69" text-anchor="middle" fill="#f6e09e" font-family="Cormorant Garamond, serif" font-style="italic" font-size="22" font-weight="600">Milan</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pin 2 & 3: Switchable Bengali Crimson Standee & Floral Welcome Easel -->
+        <div class="royal-glass easel-showcase-card gsap-reveal">
+          <div class="filter-pills" style="margin-bottom: 0;">
+            <button class="filter-pill is-active" data-easel-mode="crimson" type="button">🪔 Bengali Crimson Arch</button>
+            <button class="filter-pill" data-easel-mode="floral" type="button">🌸 Floral Welcome Standee</button>
+          </div>
+
+          <div id="easel-crimson" class="easel-poster easel-poster--crimson">
+            <div>
+              <p class="bengali-mantra" style="font-size: 1.38rem; color: #ffe7ac; line-height: 1.55;">
+                যদিদং হৃদয়ং মম ।<br />তদস্তু হৃদয়ং তব ॥
+              </p>
+              <span style="font-size: 0.72rem; letter-spacing: 0.14em; color: rgba(255,231,172,0.75); text-transform: uppercase;">
+                May this heart of mine become yours
+              </span>
+            </div>
+
+            <div class="easel-arch-photo">
+              <img src="assets/real-royal-bridal.jpg" alt="Babita and Milan in traditional bridal wedding attire" loading="lazy" />
+            </div>
+
+            <div>
+              <div style="font-size: 0.85rem; color: #f6d38b; margin-bottom: 4px;">🪷 শুভ বিবাহ • ২২শে ফেব্রুয়ারি ২০২৭</div>
+              <h3 class="bengali-mantra gold-foil-text" style="font-size: 2.15rem; font-weight: 700;">
+                ববিতা ও মিলন
+              </h3>
+              <div style="font-family: var(--font-title); font-size: 0.78rem; letter-spacing: 0.2em; color: #f7deb0;">
+                BABITA NAYEK &amp; MILAN MAJI
+              </div>
+            </div>
+          </div>
+
+          <div id="easel-floral" class="easel-poster easel-poster--floral is-hidden">
+            <div>
+              <div style="font-family: var(--font-editorial); font-style: italic; font-size: 1.45rem; color: #9b1c31;">
+                Welcome to Our
+              </div>
+              <div style="font-family: var(--font-title); font-size: 1.15rem; letter-spacing: 0.22em; font-weight: 700; color: #2b1318;">
+                WEDDING CELEBRATION
+              </div>
+              <div style="display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; font-family: var(--font-display); font-size: 1.45rem; color: #6b0f1f;">
+                <span>BABITA</span>
+                <span aria-hidden="true">💍</span>
+                <span>MILAN</span>
+              </div>
+            </div>
+
+            <div class="easel-arch-photo" style="border-color: #9b1c31;">
+              <img src="assets/real-reception-sofa.jpg" alt="Babita and Milan Reception Floral Standee Portrait" loading="lazy" />
+            </div>
+
+            <div>
+              <div style="font-family: var(--font-title); font-size: 0.82rem; letter-spacing: 0.16em; color: #284b38; font-weight: 700;">
+                22 FEBRUARY 2027 • DEBRA, WEST BENGAL
+              </div>
+              <p style="font-family: var(--font-editorial); font-style: italic; font-size: 1rem; color: #5c363b; margin-top: 4px;">
+                Ashirbaad • Gaye Holud • Subho Bibaho • Bou-bhat
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pin 6: Interactive Royal Crimson Resham Scroll (Farman) Invitation -->
+      <div class="scroll-showcase-wrap gsap-reveal">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; max-width: 580px; margin: 0 auto;">
+          <div style="text-align: left;">
+            <span style="font-family: var(--font-title); font-size: 0.78rem; letter-spacing: 0.18em; color: var(--gold-300);">
+              📜 ROYAL CRIMSON RESHAM SCROLL
+            </span>
+            <h3 style="font-family: var(--font-display); font-size: 1.45rem;" class="gold-foil-text">
+              The Shahi Farman Invitation
+            </h3>
+          </div>
+          <button id="toggle-scroll-btn" class="btn-royal-outline" type="button" style="padding: 9px 18px;">
+            📜 Roll Up Scroll
+          </button>
+        </div>
+
+        <div class="scroll-invite-stage">
+          <div class="scroll-rod"></div>
+          <div class="scroll-tassel" aria-hidden="true">
+            <div class="scroll-tassel-cord"></div>
+            <div class="scroll-tassel-tuft"></div>
+          </div>
+
+          <div id="scroll-parchment" class="scroll-parchment">
+            <div style="font-family: var(--font-display); font-size: 1.85rem; color: #f7e19c; letter-spacing: 0.08em; margin-bottom: 6px;">
+              BM
+            </div>
+            <p style="font-family: var(--font-editorial); font-style: italic; font-size: 1.05rem; color: #f6d58e; margin-bottom: 14px;">
+              "Never above you, never below you, always beside you"
+            </p>
+            <p class="bengali-mantra" style="font-size: 1.08rem; color: #fff2cc; margin-bottom: 12px;">
+              যদিদং হৃদয়ং মম । তদস্তু হৃদয়ং তব ॥
+            </p>
+            <p style="font-family: var(--font-editorial); font-size: 1.12rem; line-height: 1.65; color: #fce8c3;">
+              With the blessings of Almighty and elders of the <strong>Nayek &amp; Maji</strong> families,<br />
+              we cordially invite you to grace the auspicious wedding ceremony of
+            </p>
+            <div style="margin: 16px 0;">
+              <div style="font-family: var(--font-display); font-size: 1.65rem; color: #fff4c4;">Babita Nayek</div>
+              <div style="font-family: var(--font-editorial); font-style: italic; font-size: 1.1rem; color: #f2c96b;">weds</div>
+              <div style="font-family: var(--font-display); font-size: 1.65rem; color: #fff4c4;">Milan Maji</div>
+            </div>
+            <p style="font-size: 0.92rem; color: #ffe7b3;">
+              <strong>Monday, 22 February 2027</strong> • Subho Bibaho<br />
+              Followed by Bodhu Baran &amp; Bou-bhat Reception
+            </p>
+
+            <div class="scroll-footer-grid">
+              <div style="font-size: 0.78rem; line-height: 1.5; color: #f6dcb0;">
+                <strong>Bride's Residence:</strong> Khasbazar, Debra, Paschim Medinipur - 721160<br />
+                <strong>Groom's Residence:</strong> Gopal Punja, Khanamohan, Debra - 721126
+              </div>
+              <svg width="64" height="64" viewBox="0 0 80 80" fill="none" stroke="#f6e09e" stroke-width="1.6" aria-hidden="true">
+                <circle cx="28" cy="24" r="7" />
+                <path d="M18 68 L22 36 H34 L40 68 Z" />
+                <circle cx="54" cy="22" r="7" />
+                <path d="M44 68 L48 34 H60 L64 68 Z" />
+                <path d="M54 10 L58 16 H50 Z" fill="rgba(246,224,158,0.45)" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="scroll-rod"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 3: ANIMATED EVENT SCHEDULE (BENGALI ROYAL WEDDING RITUALS)
+       ======================================================================= -->
+  <section id="schedule" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">🪔 शुभ मुहुर्त • শুভ বিবাহ অনুষ্ঠান</div>
+        <h2 class="section-title gold-foil-text">Royal Bengali Wedding Celebrations</h2>
+        <p class="section-subtitle">
+          Explore Pre-Wedding rituals, our sacred Wedding Day on 22 February 2027, and Post-Wedding receptions.
+        </p>
+        <div class="royal-divider"><span>✦</span></div>
+      </div>
+
+      <div class="filter-pills" role="tablist" aria-label="Filter wedding events by chapter">
+        <button class="filter-pill is-active" data-schedule-filter="all" type="button">All Ceremonies</button>
+        <button class="filter-pill" data-schedule-filter="pre" type="button">1. Pre-Wedding Events</button>
+        <button class="filter-pill" data-schedule-filter="wedding" type="button">2. Wedding Day • 22 Feb 2027</button>
+        <button class="filter-pill" data-schedule-filter="post" type="button">3. Post-Wedding Events</button>
+      </div>
+
+      <div class="schedule-grid">
+        <!-- 1. PRE-WEDDING EVENTS -->
+        <article class="royal-glass event-card gsap-reveal" data-day="pre">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Pre-Wedding • Ritual I</span>
+              <span class="event-sanskrit">आशीर्वाद • আশীর্বাদ</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Ashirbaad</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Sacred elders' blessings with dhan-durba (paddy &amp; grass), conch shells, and ceremonial gifts uniting the Nayek and Maji families.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Pre-Wedding Auspicious Muhurat</div>
+              <div>🏰 Bride &amp; Groom Family Residences</div>
+              <div>👗 Attire: Heritage Silks &amp; Festive Pastels</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Ashirbaad Ceremony" data-start="20270220T103000" data-end="20270220T133000" data-location="Khasbazar, Debra, Paschim Medinipur, West Bengal 721160" data-desc="Pre-Wedding Ashirbaad Ceremony for Babita & Milan">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <article class="royal-glass event-card gsap-reveal" data-day="pre">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Pre-Wedding • Ritual II</span>
+              <span class="event-sanskrit">আইবুড়ো ভাত</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Aiburo-bhaat</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Beloved traditional celebratory feast hosted with family love, brass thalis, payesh, and joyful songs before the wedding day.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Pre-Wedding Feast</div>
+              <div>🏰 Khasbazar &amp; Gopal Punja, Debra</div>
+              <div>👗 Attire: Traditional Bengali Ethnic Wear</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Aiburo-bhaat Feast" data-start="20270221T130000" data-end="20270221T160000" data-location="Khasbazar, Debra, Paschim Medinipur, West Bengal 721160" data-desc="Traditional Aiburo-bhaat celebration">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <article class="royal-glass event-card gsap-reveal" data-day="pre">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Pre-Wedding • Morning</span>
+              <span class="event-sanskrit">গায়ে হলুদ</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Gaye Holud</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Auspicious turmeric-sandalwood anointing sent in ornate tattva platters accompanied by ululudhwani and marigold blooms.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Feb 22, 2027 • Morning Ritual</div>
+              <div>🏰 Khasbazar &amp; Gopal Punja, Debra</div>
+              <div>👗 Attire: Saffron, Marigold &amp; Ivory</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Gaye Holud Ceremony" data-start="20270222T090000" data-end="20270222T120000" data-location="Khasbazar, Debra, Paschim Medinipur, West Bengal 721160" data-desc="Gaye Holud turmeric ritual">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <!-- 2. WEDDING DAY (22 FEB 2027) -->
+        <article class="royal-glass event-card gsap-reveal" data-day="wedding">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Wedding Day • Feb 22</span>
+              <span class="event-sanskrit">বরযাত্রী ও বরবরণ</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Bor Jatri &amp; Bor Boron</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Grand arrival of Milan's Bor Jatri procession welcomed with aarti, baran dala, conch shells, and showering petals at the Bride's residence.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Feb 22, 2027 • Evening Arrival</div>
+              <div>🏰 Khasbazar, Debra (Bride's Venue)</div>
+              <div>👗 Attire: Regal Crimson, Gold &amp; Dhakai Jamdani</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Bor Jatri & Bor Boron" data-start="20270222T180000" data-end="20270222T193000" data-location="Khasbazar, Debra, Paschim Medinipur, West Bengal 721160" data-desc="Groom procession & traditional welcome">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <article class="royal-glass event-card gsap-reveal" data-day="wedding">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Wedding Day • Feb 22</span>
+              <span class="event-sanskrit">সাতপাক • শুভদৃষ্টি • মালাবদল</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Saat Paak, Subho Drishti &amp; Mala Bodol</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Babita circles the mandap seven times veiled in betel leaves, followed by the magical first gaze and fragrant jasmine-rose garland exchange.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Feb 22, 2027 • Subho Lagna</div>
+              <div>🏰 Khasbazar, Debra, Paschim Medinipur</div>
+              <div>👗 Attire: Traditional Banarasi &amp; Panjabi</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Saat Paak, Subho Drishti & Mala Bodol" data-start="20270222T193000" data-end="20270222T204500" data-location="Khasbazar, Debra, Paschim Medinipur, West Bengal 721160" data-desc="Saat Paak, Subho Drishti & garland exchange">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <article class="royal-glass event-card gsap-reveal" data-day="wedding">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Wedding Day • Feb 22</span>
+              <span class="event-sanskrit">সম্প্রদান • যজ্ঞ • সপ্তপদী</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Sampradan, Yagna &amp; Saptapadi</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Sacred Vedic mantras, gathbandhan tie, holy Agni Yagna, and seven eternal vows binding Babita and Milan for seven lifetimes.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Feb 22, 2027 • Sacred Pheras</div>
+              <div>🏰 Khasbazar, Debra, Paschim Medinipur</div>
+              <div>👗 Attire: Ceremonial Silk &amp; Gold</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Sampradan, Yagna & Saptapadi" data-start="20270222T204500" data-end="20270222T223000" data-location="Khasbazar, Debra, Paschim Medinipur, West Bengal 721160" data-desc="Sampradan, sacred fire Yagna & Saptapadi">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <article class="royal-glass event-card gsap-reveal" data-day="wedding">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Wedding Day • Finale</span>
+              <span class="event-sanskrit">অঞ্জলি ও সিঁদুর দান</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Anjali &amp; Sindoor Daan</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Sacred puffed-rice offerings into the fire and the timeless moment of Sindoor Daan under the crimson veil, sealing their eternal bond.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Feb 22, 2027 • Wedding Finale</div>
+              <div>🏰 Khasbazar, Debra, Paschim Medinipur</div>
+              <div>👗 Attire: Auspicious Crimson &amp; Gold</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Anjali & Sindoor Daan" data-start="20270222T223000" data-end="20270222T234500" data-location="Khasbazar, Debra, Paschim Medinipur, West Bengal 721160" data-desc="Anjali & Sindoor Daan ceremony">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <!-- 3. POST-WEDDING EVENTS -->
+        <article class="royal-glass event-card gsap-reveal" data-day="post">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Post-Wedding • Ritual I</span>
+              <span class="event-sanskrit">বিদায় ও বধূ বরণ</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Biday &amp; Bodhu Baran</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Heartfelt Biday blessings from the Nayek home followed by Babita's royal Bodhu Baran welcome with alta-steps at the Maji residence.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Feb 23, 2027 • Post-Wedding</div>
+              <div>🏰 Khasbazar ➔ Gopal Punja, Khanamohan</div>
+              <div>👗 Attire: Traditional Red-Bordered Silk</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Biday & Bodhu Baran" data-start="20270223T100000" data-end="20270223T150000" data-location="Gopal Punja, Khanamohan, Debra, Paschim Medinipur, West Bengal 721126" data-desc="Biday farewell & Bodhu Baran welcome">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+
+        <article class="royal-glass event-card gsap-reveal" data-day="post">
+          <div>
+            <div class="event-top-row">
+              <span class="event-badge">Post-Wedding • Grand Reception</span>
+              <span class="event-sanskrit">বউভাত ও প্রীতিভোজ</span>
+            </div>
+            <h3 class="event-name" style="margin: 12px 0 8px;">Bou-bhat &amp; Reception</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 14px;">
+              Grand royal feast hosted by the Maji family celebrating the newlyweds with music, floral decor, and warm blessings from all guests.
+            </p>
+            <div class="event-meta-list">
+              <div>🕰️ Feb 24, 2027 • Evening Reception</div>
+              <div>🏰 Gopal Punja, Khanamohan, Debra (Groom's Venue)</div>
+              <div>👗 Attire: Royal Evening Couture / Sherwani &amp; Saree</div>
+            </div>
+          </div>
+          <button class="event-ics-btn" type="button" data-title="Bou-bhat & Grand Reception" data-start="20270224T190000" data-end="20270224T233000" data-location="Gopal Punja, Khanamohan, Debra, Paschim Medinipur, West Bengal 721126" data-desc="Bou-bhat & Reception celebration hosted by the Maji Family">
+            📅 Save to Calendar (.ics)
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 4: CINEMA PHOTO PRESENTATION, CURATED GALLERY & DIGITAL FRAME
+       ======================================================================= -->
+  <section id="gallery" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">📸 Royal Cinema &amp; Curated Moments</div>
+        <h2 class="section-title gold-foil-text">Royal Photo Gallery &amp; Digital Frame</h2>
+        <p class="section-subtitle">
+          Experience sweeping cinematic perspectives, curated visual storytelling, and our gilded digital heirloom frame featuring real portraits of Babita &amp; Milan.
+        </p>
+        <div class="royal-divider"><span>🏰</span></div>
+      </div>
+
+      <!-- Drone-Style Photo Presentation -->
+      <div class="royal-glass drone-cinema-stage gsap-reveal">
+        <div id="drone-viewport" class="drone-viewport mode-orbit">
+          <img id="drone-main-img" src="assets/real-royal-bridal.jpg" alt="Babita and Milan Royal Crimson and Gold Bridal Portrait" />
+          <div class="drone-hud-overlay">
+            <div class="drone-hud-top">
+              <span class="drone-rec-dot">CINEMA CAM • 4K HDR</span>
+              <span id="drone-alt-hud">ROYAL PORTRAIT • BABITA &amp; MILAN COUTURE</span>
+            </div>
+            <div class="drone-hud-bottom">
+              <div class="drone-caption-box">
+                <h3 id="drone-title">Royal Crimson &amp; Gold Bridal Portrait</h3>
+                <p id="drone-caption">Babita in embroidered crimson bridal lehenga and Milan in ivory sherwani with velvet shawl.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="drone-controls">
+          <div class="filter-pills" style="margin: 0;">
+            <button class="filter-pill is-active" data-drone-mode="orbit" type="button">🚁 Smooth Orbit</button>
+            <button class="filter-pill" data-drone-mode="flyover" type="button">🦅 Palace Pan</button>
+            <button class="filter-pill" data-drone-mode="tilt" type="button">🎥 3D Gimbal Tilt</button>
+          </div>
+          <div style="display: flex; gap: 10px;">
+            <button id="drone-prev-btn" class="icon-pill-btn" type="button">◀ Prev Photo</button>
+            <button id="drone-next-btn" class="icon-pill-btn" type="button">Next Photo ▶</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Curated Photo Gallery Filters + Grid -->
+      <div class="filter-pills">
+        <button class="filter-pill is-active" data-gallery-filter="all" type="button">✨ All Moments</button>
+        <button class="filter-pill" data-gallery-filter="couple" type="button">❤️ Couple Portraits</button>
+        <button class="filter-pill" data-gallery-filter="ceremony" type="button">💌 Cards &amp; Montage</button>
+        <button class="filter-pill" data-gallery-filter="aerial" type="button">🌹 Reception &amp; Garden</button>
+      </div>
+
+      <div id="ai-gallery-grid" class="ai-gallery-grid gsap-reveal"></div>
+
+      <!-- Digital Photo Frame Carousel -->
+      <div class="digital-frame-wrap gsap-reveal">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+          <span style="font-family: var(--font-title); font-size: 0.82rem; letter-spacing: 0.16em; color: var(--gold-300);">
+            🖼️ ROYAL DIGITAL HEIRLOOM FRAME
+          </span>
+          <span style="font-size: 0.78rem; color: var(--text-muted);">Auto-advancing Ken Burns exhibition</span>
+        </div>
+
+        <div id="digital-frame-slides" class="digital-frame-screen"></div>
+
+        <div class="digital-frame-bar">
+          <p id="digital-frame-caption" style="font-family: var(--font-editorial); font-style: italic; font-size: 1.05rem; color: var(--gold-200);"></p>
+          <div style="display: flex; gap: 8px;">
+            <button id="frame-prev-btn" class="icon-pill-btn" type="button">◀</button>
+            <button id="frame-pause-btn" class="icon-pill-btn" type="button">❚❚ Pause Frame</button>
+            <button id="frame-next-btn" class="icon-pill-btn" type="button">▶</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 5: WEDDING LIVESTREAM THEATER
+       ======================================================================= -->
+  <section id="livestream" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">🎥 Global Royal Broadcast</div>
+        <h2 class="section-title gold-foil-text">Wedding Livestream Pavilion</h2>
+        <p class="section-subtitle">
+          Join our sacred Vedic ceremonies live from anywhere in the world in 4K multi-camera splendor.
+        </p>
+        <div class="royal-divider"><span>✨</span></div>
+      </div>
+
+      <div class="royal-glass livestream-card gsap-reveal">
+        <div class="livestream-grid">
+          <div class="stream-player">
+            <img id="stream-feed-img" src="assets/real-royal-bridal.jpg" alt="Babita and Milan Wedding Livestream Preview" />
+            <div id="floating-reactions-layer" class="floating-reactions-layer"></div>
+            <div class="stream-overlay">
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+                <span class="stream-live-pill">● Broadcast Ready • Feb 22, 2027 • 7:00 PM IST</span>
+                <span style="font-size: 0.78rem; padding: 5px 12px; border-radius: 999px; background: rgba(0,0,0,0.65); color: var(--gold-200);">
+                  👁️ 1,248 Guests Registered
+                </span>
+              </div>
+              <div>
+                <div style="font-size: 0.76rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-300);">
+                  ACTIVE CAMERA FEED
+                </div>
+                <h3 id="stream-cam-label" style="font-family: var(--font-display); color: #fff6dc; font-size: 1.35rem;">
+                  Cam 01 • Subho Drishti &amp; Saptapadi Mandap
+                </h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="stream-sidebar">
+            <div>
+              <h4 style="font-family: var(--font-title); font-size: 0.92rem; letter-spacing: 0.14em; color: var(--gold-300); margin-bottom: 12px;">
+                SWITCH CAMERA ANGLE
+              </h4>
+              <div class="cam-btn-list">
+                <button class="cam-btn is-active" type="button" data-cam-name="Cam 01 • Subho Drishti &amp; Saptapadi Mandap" data-cam-img="assets/real-royal-bridal.jpg">
+                  <span>🪔 Cam 01 • Mandap &amp; Vows</span>
+                  <span style="font-size: 0.74rem; color: var(--gold-300);">4K</span>
+                </button>
+                <button class="cam-btn" type="button" data-cam-name="Cam 02 • Chandelier Reception Stage" data-cam-img="assets/real-reception-sofa.jpg">
+                  <span>✨ Cam 02 • Reception Stage</span>
+                  <span style="font-size: 0.74rem; color: var(--gold-300);">HDR</span>
+                </button>
+                <button class="cam-btn" type="button" data-cam-name="Cam 03 • Garden Celebration Lawn" data-cam-img="assets/real-garden-couple.jpg">
+                  <span>🌹 Cam 03 • Garden Lawn</span>
+                  <span style="font-size: 0.74rem; color: var(--gold-300);">LIVE</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <div style="font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px;">
+                Send Live Blessings On Screen
+              </div>
+              <div class="reaction-bar">
+                <button class="reaction-trigger" type="button" data-emoji="❤️" title="Send Love">❤️</button>
+                <button class="reaction-trigger" type="button" data-emoji="🪔" title="Light Diya">🪔</button>
+                <button class="reaction-trigger" type="button" data-emoji="🌹" title="Shower Roses">🌹</button>
+                <button class="reaction-trigger" type="button" data-emoji="✨" title="Sparkle">✨</button>
+                <button class="reaction-trigger" type="button" data-emoji="🙏" title="Namaste">🙏</button>
+              </div>
+            </div>
+
+            <button id="stream-notify-btn" class="btn-royal" type="button" style="width: 100%;">
+              🔔 Set Livestream Pheras Alert
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 6: INTERACTIVE GOOGLE MAPS & ROYAL VENUE NAVIGATION
+       ======================================================================= -->
+  <section id="venue-map" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">🗺️ Royal Venue Navigation</div>
+        <h2 class="section-title gold-foil-text">Wedding &amp; Reception Venues</h2>
+        <p class="section-subtitle">
+          Navigate seamlessly to both family residences in Debra, Paschim Medinipur with one-tap Google Maps directions.
+        </p>
+        <div class="royal-divider"><span>🧭</span></div>
+      </div>
+
+      <div class="maps-grid gsap-reveal">
+        <div class="venue-selector-list">
+          <button class="venue-card-btn is-active" type="button" data-query="22.3924332,87.6257935" data-map-url="https://maps.app.goo.gl/NtQdoDupNRchg2VUA" data-label="Bride's Venue • Khasbazar, Debra, Paschim Medinipur - 721160">
+            <div style="font-size: 0.74rem; letter-spacing: 0.14em; color: var(--gold-400); text-transform: uppercase;">Bride's Residence • Wedding Venue (22 Feb 2027)</div>
+            <h4 style="font-family: var(--font-display); font-size: 1.25rem; margin: 4px 0;">Nayek Residence • Khasbazar</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">Khasbazar, Debra, Paschim Medinipur, West Bengal - 721160 • Ashirbaad, Gaye Holud, Bor Boron, Subho Drishti &amp; Saptapadi.</p>
+          </button>
+
+          <button class="venue-card-btn" type="button" data-query="Gopal Punja, Khanamohan, Debra, Paschim Medinipur, West Bengal 721126" data-map-url="https://maps.app.goo.gl/PkSbwYkoRr27KZew9" data-label="Groom's Venue • Gopal Punja, Khanamohan, Debra - 721126">
+            <div style="font-size: 0.74rem; letter-spacing: 0.14em; color: var(--gold-400); text-transform: uppercase;">Groom's Residence • Bodhu Baran &amp; Bou-bhat</div>
+            <h4 style="font-family: var(--font-display); font-size: 1.25rem; margin: 4px 0;">Maji Residence • Gopal Punja</h4>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">Gopal Punja, Khanamohan, Debra, Paschim Medinipur, West Bengal - 721126 • Bodhu Baran &amp; Bou-bhat Reception.</p>
+          </button>
+
+          <div class="royal-glass" style="padding: 16px 18px; border-radius: 16px;">
+            <div style="font-size: 0.74rem; letter-spacing: 0.14em; color: var(--gold-400); text-transform: uppercase;">Direct Map Links</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
+              <a href="https://maps.app.goo.gl/NtQdoDupNRchg2VUA" target="_blank" rel="noopener" class="btn-royal-outline" style="padding: 8px 14px; font-size: 0.75rem;">
+                📍 Bride Venue Map
+              </a>
+              <a href="https://maps.app.goo.gl/PkSbwYkoRr27KZew9" target="_blank" rel="noopener" class="btn-royal-outline" style="padding: 8px 14px; font-size: 0.75rem;">
+                📍 Groom Venue Map
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="royal-glass map-frame-box">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 4px 6px;">
+            <strong id="map-selected-venue" style="font-family: var(--font-title); font-size: 0.9rem; color: var(--gold-200);">
+              Bride's Venue • Khasbazar, Debra, Paschim Medinipur - 721160
+            </strong>
+            <a id="map-directions-link" href="https://maps.app.goo.gl/NtQdoDupNRchg2VUA" target="_blank" rel="noopener" class="btn-royal" style="padding: 9px 18px; font-size: 0.75rem;">
+              🗺️ Launch Google Maps
+            </a>
+          </div>
+          <iframe
+            id="royal-map-iframe"
+            class="map-iframe"
+            title="Interactive Google Map of Wedding Venues in Debra, Paschim Medinipur"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=22.3924332,87.6257935&t=&z=16&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 7: PREMIUM RSVP DASHBOARD (EMAIL CONFIRMATION + WHATSAPP)
+       ======================================================================= -->
+  <section id="rsvp" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">💌 Royal Darbar Concierge</div>
+        <h2 class="section-title gold-foil-text">Premium RSVP Dashboard</h2>
+        <p class="section-subtitle">
+          Kindly grace us with your confirmation by February 5, 2027 to receive your bespoke Golden E-Pass.
+        </p>
+        <div class="royal-divider"><span>♛</span></div>
+      </div>
+
+      <div class="rsvp-layout">
+        <form id="rsvp-form" class="royal-glass rsvp-form-card gsap-reveal">
+          <div class="form-grid form-grid--2" style="margin-bottom: 16px;">
+            <div class="field-group">
+              <label class="field-label" for="rsvp-name">Guest / Family Name</label>
+              <input id="rsvp-name" class="royal-input" type="text" required placeholder="e.g. Subrata &amp; Ananya Roy" />
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="rsvp-email">Email for Royal E-Pass</label>
+              <input id="rsvp-email" class="royal-input" type="email" required placeholder="guest@example.com" />
+            </div>
+          </div>
+
+          <div class="form-grid form-grid--2" style="margin-bottom: 16px;">
+            <div class="field-group">
+              <label class="field-label" for="rsvp-status">Attendance</label>
+              <select id="rsvp-status" class="royal-select">
+                <option value="Joyfully Attending">Joyfully Attending</option>
+                <option value="Attending Virtually via Livestream">Attending Virtually via Livestream</option>
+                <option value="Sending Warm Blessings from Afar">Sending Warm Blessings from Afar</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="rsvp-guests">Party Size</label>
+              <select id="rsvp-guests" class="royal-select">
+                <option value="1">1 Royal Guest</option>
+                <option value="2" selected>2 Royal Guests</option>
+                <option value="3">3 Royal Guests</option>
+                <option value="4">4 Royal Guests</option>
+                <option value="5">5+ Family Delegation</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group" style="margin-bottom: 16px;">
+            <span class="field-label">Ceremonies Attending</span>
+            <div class="event-checks">
+              <label class="check-chip"><input type="checkbox" name="rsvp_events" value="Ashirbaad & Aiburo-bhaat" checked /> Ashirbaad &amp; Aiburo-bhaat</label>
+              <label class="check-chip"><input type="checkbox" name="rsvp_events" value="Gaye Holud" checked /> Gaye Holud</label>
+              <label class="check-chip"><input type="checkbox" name="rsvp_events" value="Wedding Day (22 Feb 2027)" checked /> Wedding Day (22 Feb)</label>
+              <label class="check-chip"><input type="checkbox" name="rsvp_events" value="Bodhu Baran & Bou-bhat" checked /> Bodhu Baran &amp; Bou-bhat</label>
+            </div>
+          </div>
+
+          <div class="field-group" style="margin-bottom: 20px;">
+            <label class="field-label" for="rsvp-dietary">Royal Dining &amp; Hospitality Note</label>
+            <select id="rsvp-dietary" class="royal-select">
+              <option value="Traditional Bengali Royal Feast">Traditional Bengali Royal Feast</option>
+              <option value="Pure Vegetarian / Sattvik Feast">Pure Vegetarian / Sattvik Feast</option>
+              <option value="Special Dietary Request">Special Dietary Request</option>
+            </select>
+          </div>
+
+          <div class="rsvp-actions-row">
+            <button type="submit" class="btn-royal">✉️ Confirm &amp; Send Email E-Pass</button>
+            <button id="whatsapp-rsvp-btn" type="button" class="whatsapp-btn">📱 RSVP via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 8: GUESTBOOK & ROYAL BLESSING WALL
+       ======================================================================= -->
+  <section id="guestbook" class="royal-section">
+    <div class="section-container">
+      <div class="section-header gsap-reveal">
+        <div class="section-kicker">📖 आशीर्वाद • Sacred Blessing Wall</div>
+        <h2 class="section-title gold-foil-text">Guestbook &amp; Royal Blessing Composer</h2>
+        <p class="section-subtitle">
+          Inscribe your heartfelt wishes for Babita &amp; Milan, or let our Royal Poet craft a Sanskrit or Sufi blessing for you.
+        </p>
+        <div class="royal-divider"><span>🪷</span></div>
+      </div>
+
+      <div class="guestbook-layout">
+        <form id="guestbook-form" class="royal-glass rsvp-form-card gsap-reveal">
+          <div class="ai-composer-box">
+            <div style="font-family: var(--font-title); font-size: 0.8rem; letter-spacing: 0.14em; color: var(--gold-300); margin-bottom: 10px;">
+              ✨ ROYAL BLESSING COMPOSER
+            </div>
+            <div class="form-grid form-grid--2" style="margin-bottom: 12px;">
+              <select id="ai-tone-select" class="royal-select" aria-label="Select blessing poetic style">
+                <option value="vedic">Vedic Sanskrit &amp; Sacred</option>
+                <option value="sufi">Poetic Sufi &amp; Moonlight</option>
+                <option value="royal">Grand Royal Celebration Toast</option>
+              </select>
+              <select id="ai-relation-select" class="royal-select" aria-label="Select relationship to couple">
+                <option value="friend">Dear Friend</option>
+                <option value="elder">Family Elder</option>
+                <option value="sibling">Sibling / Cousin</option>
+              </select>
+            </div>
+            <button id="ai-generate-wish-btn" class="btn-royal-outline" type="button" style="width: 100%; padding: 10px 16px;">
+              ✨ Compose Royal Blessing
+            </button>
+          </div>
+
+          <div class="field-group" style="margin-bottom: 14px;">
+            <label class="field-label" for="wish-author-input">Your Name</label>
+            <input id="wish-author-input" class="royal-input" type="text" required placeholder="e.g. Debasish &amp; Mousumi Sen" />
+          </div>
+
+          <div class="field-group" style="margin-bottom: 14px;">
+            <label class="field-label" for="wish-seal-select">Blessing Seal</label>
+            <select id="wish-seal-select" class="royal-select">
+              <option value="🪔 Vedic Ashirwad">🪔 Vedic Ashirwad</option>
+              <option value="🌹 Royal Toast">🌹 Royal Toast</option>
+              <option value="✨ Floral Blessing">✨ Floral Blessing</option>
+            </select>
+          </div>
+
+          <div class="field-group" style="margin-bottom: 18px;">
+            <label class="field-label" for="wish-message-input">Your Blessing Message</label>
+            <textarea id="wish-message-input" class="royal-textarea" rows="4" required placeholder="Write a timeless wish or click 'Compose Royal Blessing' above..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-royal" style="width: 100%;">📖 Inscribe onto Blessing Wall</button>
+        </form>
+
+        <div id="wishes-wall" class="wishes-wall gsap-reveal" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       SECTION 9: ELEGANT FOOTER WITH ROYAL FAMILY DETAILS
+       ======================================================================= -->
+  <footer class="royal-footer">
+    <div class="section-container">
+      <div style="text-align: center;">
+        <p class="sanskrit-shloka" style="font-size: 1.25rem; margin-bottom: 8px;">॥ वसुधैव कुटुम्बकम् • शुभमस्तु ॥</p>
+        <h2 class="gold-foil-text" style="font-family: var(--font-display); font-size: clamp(1.7rem, 3.6vw, 2.5rem);">
+          With Infinite Love &amp; Warmth
+        </h2>
+      </div>
+
+      <div class="families-grid">
+        <div class="royal-glass family-card">
+          <div class="family-crest">♛</div>
+          <h3 class="family-title gold-foil-text">The Nayek Family (Bride)</h3>
+          <p style="color: var(--text-secondary); font-family: var(--font-editorial); font-size: 1.15rem;">
+            Residence of Babita Nayek
+          </p>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 6px;">
+            Khasbazar, Debra, Paschim Medinipur,<br />West Bengal - 721160
+          </p>
+        </div>
+
+        <div class="royal-glass family-card">
+          <div class="family-crest">🪷</div>
+          <h3 class="family-title gold-foil-text">The Maji Family (Groom)</h3>
+          <p style="color: var(--text-secondary); font-family: var(--font-editorial); font-size: 1.15rem;">
+            Residence of Milan Maji
+          </p>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 6px;">
+            Gopal Punja, Khanamohan, Debra,<br />Paschim Medinipur, West Bengal - 721126
+          </p>
+        </div>
+
+        <div class="royal-glass family-card">
+          <div class="family-crest">🪔</div>
+          <h3 class="family-title gold-foil-text">Royal Concierge Desk</h3>
+          <p style="color: var(--text-secondary); font-size: 0.92rem;">
+            Venue Guidance, Guest Hospitality &amp; Celebration Inquiries
+          </p>
+          <div class="concierge-contact">
+            <a href="mailto:bibekbandhu1001@gmail.com">✉️ bibekbandhu1001@gmail.com</a>
+            <a href="tel:+918695744823">📞 +91 8695744823</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; color: var(--text-muted); font-size: 0.84rem; padding-top: 12px; border-top: 1px solid rgba(212,175,55,0.18);">
+        Crafted for the Royal Union of Babita Nayek &amp; Milan Maji • 22 February 2027 • Debra, Paschim Medinipur, West Bengal
+      </div>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       EMAIL CONFIRMATION / ROYAL E-PASS MODAL & TOAST
+       ======================================================================= -->
+  <div id="rsvp-email-modal" class="royal-modal" role="dialog" aria-modal="true" aria-labelledby="rsvp-modal-title">
+    <div class="royal-glass royal-modal-dialog">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+        <h3 id="rsvp-modal-title" class="gold-foil-text" style="font-family: var(--font-display); font-size: 1.45rem;">
+          💌 Royal RSVP Email Confirmation
+        </h3>
+        <button id="close-email-modal" class="icon-pill-btn" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div id="rsvp-email-body"></div>
+    </div>
+  </div>
+
+  <div id="royal-toast" class="royal-toast" role="status" aria-live="polite"></div>
+
+  <button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Scroll back to top" title="Back to top">
+    ▲
+  </button>
+
+  <!-- GSAP 3 + ScrollTrigger CDN (Progressive enhancement — everything works smoothly even offline) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="scripts/particles.js" defer></script>
+  <script src="scripts/audio.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
